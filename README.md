@@ -1,3 +1,12 @@
+# SGHSSVidaPlusPublic
+Projeto multidisciplinar de conclusão de curso.
+
+O projeto visa o desenvolvimento de um sistema de gerenciamento e gestão hospitalar, com foco total no Back-End, construção do banco de dados e engenharia de software.
+
+A tecnologia escolhida para esse projeto foi o Django.
+
+Este repositório contém a ultima versão de desenvolvimento, além de arquivos que demonstram como o software foi projetado. 
+
 ⚠️ # Atenção:
 Em todos os casos de teste do sistema é recomendavel recriar o ambiente virtual completamente.
 
